@@ -2,8 +2,7 @@
 
 **Computational biophysicist at Uppsala University**
 
-I study how DNA shape, motion and electric charge influence the way proteins bind. I use coarse-grained models to follow whole DNA molecules, then zoom in with atomistic simulations to see which contacts change. I work with experimental colleagues to connect those predictions to scattering and binding measurements.
-
+I study how DNA shape, motion and electric charge influence the way proteins bind. I use coarse-grained models to follow whole DNA molecules, then zoom in with atomistic simulations to see which contacts change.
 ## Contributions to oxDNA
 
 I use [my fork](https://github.com/GioacchinoSchifino/oxDNA) to develop and test proposed changes to [oxDNA](https://github.com/lorenzo-rovigatti/oxDNA).
